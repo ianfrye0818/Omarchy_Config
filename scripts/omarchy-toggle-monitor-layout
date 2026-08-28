@@ -1,5 +1,7 @@
 #!/bin/bash
 
+# Lives in ~/.local/bin/omarchy-toggle-monitor-layout
+
 # omarchy:summary=Toggle the monitor arrangement between left-to-right and bottom
 
 STATE_DIR="$HOME/.local/state/omarchy"
