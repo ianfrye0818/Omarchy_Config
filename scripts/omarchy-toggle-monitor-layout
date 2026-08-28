@@ -1,0 +1,18 @@
+#!/bin/bash
+
+# omarchy:summary=Toggle the monitor arrangement between left-to-right and bottom
+
+STATE_DIR="$HOME/.local/state/omarchy"
+STATE_FILE="$STATE_DIR/monitor-layout"
+mkdir -p "$STATE_DIR"
+
+CURRENT=$(cat "$STATE_FILE" 2>/dev/null || echo "left-to-right")
+if [[ "$CURRENT" == "bottom" ]]; then
+  NEW="left-to-right"
+else
+  NEW="bottom"
+fi
+
+echo "$NEW" >"$STATE_FILE"
+hyprctl reload
+omarchy-notification-send -g 🖥️ "Monitor layout set to $NEW"
