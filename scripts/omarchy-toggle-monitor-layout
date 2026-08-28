@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Lives in ~/.local/bin/omarchy-toggle-monitor-layout
+# Canonical copy lives here; symlinked from ~/.local/bin/omarchy-toggle-monitor-layout
 
 # omarchy:summary=Toggle the monitor arrangement between left-to-right and bottom
 
